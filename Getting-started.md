@@ -1,6 +1,6 @@
 Welcome to the TheParsnipWebsite wiki!
 
-Download files here: https://1drv.ms/u/s!AraXa_9dEkgUgpc9kE85EuILdnTqkg
+To run this project, you must first download additional project files: https://1drv.ms/u/s!AraXa_9dEkgUgpc9kE85EuILdnTqkg
 
 To run this project, you will need to:
  - Use Visual Studio 2017 or above
