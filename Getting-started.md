@@ -3,7 +3,7 @@ To run this project, you will need to:
 
  - Generate the database:
      - Use SQLEXPRESS & SSMS 2016 or above to generate a database
-     - Create database tables using the scripts in 'Database Scripts' folder
+     - Populate database, using the scripts in 'Database Scripts' folder
 
  - Add additional files to root directory of the project:
      - Move the 'Resources' folder into the root directory of the project
