@@ -2,7 +2,7 @@ To run this project, you will need to:
  - Download additional project files: https://1drv.ms/u/s!AraXa_9dEkgUgpc_bxU0HmSjs8eOyg?e=hcPg2c
 
  - Generate the database:
-     - Use SQLEXPRESS & SSMS 2012 or above to generate a database
+     - Use SQLEXPRESS & SSMS 2016 or above to generate a database
      - Create database tables using the scripts in 'Database Scripts' folder
 
  - Add additional files to root directory of the project:
